@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "224401362253",
+    "project_id": "device-streaming-7358d9f1",
+    "storage_bucket": "device-streaming-7358d9f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224401362253:android:1b52e274828e55d3ccfb04",
+        "android_client_info": {
+          "package_name": "com.example.spendapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAotx_OEcrWDzXEhL4mn0Z92ngD093xfxk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
